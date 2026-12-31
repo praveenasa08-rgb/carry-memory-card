@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://carry-memory-card.onrender.com/api/:path*"
+    }
+  ]
+}
