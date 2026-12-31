@@ -1,0 +1,13 @@
+CARRY — FINAL PROJECT
+
+1. Extract this ZIP.
+2. Open the extracted Carry-Final folder in VS Code.
+3. Open a PowerShell terminal in that folder.
+4. Run: npm install
+5. Optional: copy .env.example to .env and add your Google AI Studio key.
+6. Terminal 1: npm run server
+7. Terminal 2: npm run dev
+8. Open the localhost URL printed by Vite.
+
+Read README.md for full setup and troubleshooting.
+Keep the .env file private. A parent/guardian should help manage the API account and key.
